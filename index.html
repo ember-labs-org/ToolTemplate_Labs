@@ -13,6 +13,7 @@
   main { max-width: 1100px; margin: 0 auto; padding: 16px; }
   img, svg, canvas { max-width: 100%; height: auto; }
   .scroll { overflow-x: auto; }
+  .ai-disclosure { font-size: 0.85em; opacity: 0.8; }
 </style>
 </head>
 <body>
@@ -28,6 +29,9 @@
 
   <footer>
     <p><a href="{{METHODOLOGY_URL}}" target="_blank" rel="noopener">Sources and methodology</a></p>
+    <!-- AI use disclosure (Ember AI policy). Keep it here and in METHODOLOGY.md, and use the same wording in both.
+         Replace {{AI_USE}} with what AI and people each did, e.g. "Front-end designed with AI. Data and methodology curated and verified by humans." -->
+    <p class="ai-disclosure"><strong>Disclosure of AI use:</strong> {{AI_USE}} As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.</p>
   </footer>
 </main>
 </body>
