@@ -19,7 +19,8 @@ An [Ember Labs](https://ember-labs.org/) prototype. Ember Labs tools are experim
 | `index.html` | The tool itself |
 | `data/` | Pre-built data files the tool reads, plus `data/README.md` listing each source and its licence |
 | `scripts/` | Any scripts that fetch or process data |
-| `METHODOLOGY.md` | Sources, method, assumptions and the AI disclosure. Linked from inside the tool, which also shows the AI disclosure in its footer |
+| `METHODOLOGY.md` | Sources, licences, method, assumptions and the AI disclosure, in full. Linked from inside the tool |
+| `CREDITS.md` | The short source credits and AI disclosure that users see inside the tool, in the credits block at the bottom of `index.html` |
 
 ## Updating the data
 
@@ -41,7 +42,8 @@ If the workflow fails with a Pages error, check that step 3 is done and that the
 
 ## Before you submit to Ember Labs
 
-1. Fill in `METHODOLOGY.md` and `data/README.md`, including the AI use disclosure. Use the same wording in the tool's footer (`{{AI_USE}}` in `index.html`).
+1. Fill in `METHODOLOGY.md`, `data/README.md` and `CREDITS.md`, including every licence and the AI use disclosure. Copy the text from `CREDITS.md` into the tool's credits block (`{{SOURCES_CREDITS}}` and `{{AI_USE}}` in `index.html`).
+   If your tool wasn't built from this template, copy these files into its repo anyway: every Labs repo needs them.
 2. Check the tool works on a phone and inside the Ember Labs page.
 3. Turn on GitHub Pages (see above) and check the published version works.
 4. Run the AI policy skill and fix anything marked "must fix".

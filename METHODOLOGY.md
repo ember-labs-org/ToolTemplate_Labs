@@ -28,7 +28,7 @@ Describe what AI did and what people did. For example:
 
 As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.
 
-Use the same wording in the tool's footer (`{{AI_USE}}` in `index.html`), so the disclosure is visible inside the tool too.
+Use the same wording in `CREDITS.md` and in the tool's credits block (`{{AI_USE}}` in `index.html`), so the disclosure is visible inside the tool too.
 
 ## Contact
 

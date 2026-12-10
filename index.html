@@ -13,7 +13,7 @@
   main { max-width: 1100px; margin: 0 auto; padding: 16px; }
   img, svg, canvas { max-width: 100%; height: auto; }
   .scroll { overflow-x: auto; }
-  .ai-disclosure { font-size: 0.85em; opacity: 0.8; }
+  .credits { font-size: 0.85em; opacity: 0.8; margin-top: 24px; }
 </style>
 </head>
 <body>
@@ -27,12 +27,13 @@
     <!-- Build the tool here. Read data from files in data/, e.g. fetch('data/example.csv'). -->
   </section>
 
-  <footer>
-    <p><a href="{{METHODOLOGY_URL}}" target="_blank" rel="noopener">Sources and methodology</a></p>
-    <!-- AI use disclosure (Ember AI policy). Keep it here and in METHODOLOGY.md, and use the same wording in both.
-         Replace {{AI_USE}} with what AI and people each did, e.g. "Front-end designed with AI. Data and methodology curated and verified by humans." -->
-    <p class="ai-disclosure"><strong>Disclosure of AI use:</strong> {{AI_USE}} As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.</p>
-  </footer>
+  <!-- Credits block: a few lines under the tool, not a page footer (the Ember Labs page has its own footer).
+       Copy the text from CREDITS.md. Replace {{SOURCES_CREDITS}} with the source credits and {{AI_USE}} with what AI
+       and people each did, e.g. "Front-end designed with AI. Data and methodology curated and verified by humans." -->
+  <section class="credits" aria-label="Sources and credits">
+    <p><strong>Sources:</strong> {{SOURCES_CREDITS}} <a href="{{METHODOLOGY_URL}}" target="_blank" rel="noopener">Methodology</a></p>
+    <p><strong>Disclosure of AI use:</strong> {{AI_USE}} As per Ember's AI use policy, responsibility for the quality and accuracy of the output lies with the author.</p>
+  </section>
 </main>
 </body>
 </html>
